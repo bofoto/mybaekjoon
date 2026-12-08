@@ -19,11 +19,11 @@
 
 | 문제 번호 | 문제 이름 | 난이도 |
 |---------|---------|-------|
+| [5086](https://www.acmicpc.net/problem/5086)    | 배수와 약수 | Bronze 3 |
+| [2869](https://www.acmicpc.net/problem/2869)    | 달팽이는 올라가고 싶다 | Bronze 1 |
+| [1193](https://www.acmicpc.net/problem/1193)    | 분수찾기 | Silver 5 |
 | [2292](https://www.acmicpc.net/problem/2292)    | 벌집 | Bronze 2 |
 | [2903](https://www.acmicpc.net/problem/2903)    | 중앙 이동 알고리즘 | Bronze 3 |
-| [2720](https://www.acmicpc.net/problem/2720)    | 세탁소 사장 동혁 | Bronze 3 |
-| [11005](https://www.acmicpc.net/problem/11005)  | 진법 변환 2 | Bronze 1 |
-| [2745](https://www.acmicpc.net/problem/2745)    | 진법 변환 | Bronze 2 |
 
 ---
 
